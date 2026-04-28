@@ -1,0 +1,4 @@
+Welcome Robert Gabriel A. Gamas (ID: 2025-0925) to File Handling in Python!
+3: LINE 3
+2: LINE 2
+1: LINE 1

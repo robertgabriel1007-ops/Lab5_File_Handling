@@ -1,0 +1,8 @@
+Hello, Welcome to Python Programming!
+File saved safely with pathlib.
+Python makes file handling easy!
+
+First extra line
+Second extra line
+Third extra line
+This line was added!
