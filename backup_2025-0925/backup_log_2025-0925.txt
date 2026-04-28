@@ -1,0 +1,8 @@
+
+=====================
+Student ID: 2025-0925
+Student Name: Robert Gabriel A. Gamas
+Original File: intro_2025-0925.txt
+Timestamp: 20260428_152604
+Backup File: intro_2025-0925_2025-0925_20260428_152604.txt
+Backup Path: c:\Users\RG Gamas\Lab5_File_Handling\backup_2025-0925\intro_2025-0925_2025-0925_20260428_152604.txt
